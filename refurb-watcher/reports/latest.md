@@ -1,4 +1,4 @@
-# Refurb-Watcher – Stand 16.12.2026 17:00
+# Refurb-Watcher – Stand 17.12.2026 00:28
 
 | Shop | Seiten | Angebote gelesen | Status |
 |---|---|---|---|
@@ -21,11 +21,6 @@ Aktive Angebote: **11** · günstigstes jetzt: **1.056,00 €** · Tiefstpreis s
 | 1.556,99 € | refurbed | [Apple MacBook Air 2025 \| 13.6" \| M4 - Mitternacht 1000 GB · Zustand: Sehr gut](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308058b/?offer=21636061) | 10.11. |
 | 1.557,01 € | refurbed | [Apple MacBook Air 2025 \| 13.6" \| M4 - Mitternacht 1000 GB · Zustand: Exzellent](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308058/?offer=21635889) | 10.11. |
 | 1.639,00 € | refurbed | [Apple MacBook Air 2025 \| 13.6" \| M4 - Mitternacht 1000 GB · Zustand: Gut](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308220c/?offer=21685335) | 09.12. |
-
-**Neu in den letzten 7 Tagen:**
-
-- 09.12. 19:58 – 1.639,00 € – refurbed – [Apple MacBook Air 2025 | 13.6" | M4 - Mitternacht 1000 GB · Zustand: Gut](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308220c/?offer=21685335)
-- 09.12. 19:58 – 2.092,99 € – refurbed – [Apple MacBook Air 2025 | 13.6" | M4 - Mitternacht 1000 GB · Zustand: Premium](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308386aa/?offer=21982412)
 
 ## MacBook Air 15" M4 (2025) Mitternacht
 
@@ -72,5 +67,3 @@ Aktive Angebote: **35** · günstigstes jetzt: **616,29 €** · Tiefstpreis sei
 
 - 16.12. 06:02 – 655,99 € – refurbed – [iPad Air (2025) | M3 | 11" - spacegrau 128 GB · Zustand: Exzellent](https://www.refurbed.de/p/ipad-air-7-2025-11/307901/?offer=21684404)
 - 16.12. 06:02 – 837,96 € – refurbed – [iPad Air (2025) | M3 | 11" - spacegrau 256 GB · Zustand: Premium](https://www.refurbed.de/p/ipad-air-7-2025-11/307924aa/?offer=14936128)
-- 09.12. 19:58 – 668,99 € – refurbed – [iPad Air (2025) | M3 | 11" - spacegrau 128 GB · Zustand: Premium](https://www.refurbed.de/p/ipad-air-7-2025-11/307901aa/?offer=21684096)
-- 09.12. 19:58 – 698,99 € – refurbed – [iPad Air (2025) | M3 | 11" - blau 128 GB · Zustand: Premium](https://www.refurbed.de/p/ipad-air-7-2025-11/307929aa/?offer=21977764)
