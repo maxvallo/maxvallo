@@ -442,13 +442,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      699.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     690.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 610.99,
    "missed": 0,
-   "price": 699.99,
+   "price": 690.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -938,18 +942,22 @@
     [
      "2026-12-21T12:59:44+00:00",
      708.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     718.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 645.99,
    "missed": 0,
-   "price": 708.99,
+   "price": 718.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
    "title": "iPad Air (2025) | M3 | 11\" - spacegrau 128 GB",
-   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307900aa/?offer=22074218",
+   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307900aa/?offer=21684428",
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307900|Sehr gut|spacegrau|": {
@@ -1766,13 +1774,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      602.44
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     610.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 529.0,
    "missed": 0,
-   "price": 602.44,
+   "price": 610.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -1841,18 +1853,22 @@
     [
      "2026-12-21T12:59:44+00:00",
      635.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     599.0
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
-   "min_price": 633.99,
+   "last_seen": "2026-12-21T22:04:55+00:00",
+   "min_price": 599.0,
    "missed": 0,
-   "price": 635.99,
+   "price": 599.0,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
    "title": "iPad Air (2025) | M3 | 11\" - spacegrau 128 GB",
-   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307901b/?offer=21899390",
+   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307901b/?offer=21678433",
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307902|Exzellent|Polarstern|": {
@@ -2229,13 +2245,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      659.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     672.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 520.36,
    "missed": 0,
-   "price": 659.99,
+   "price": 672.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -2901,18 +2921,22 @@
     [
      "2026-12-21T12:59:44+00:00",
      668.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     672.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 614.99,
    "missed": 0,
-   "price": 668.99,
+   "price": 672.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
    "title": "iPad Air (2025) | M3 | 11\" - Polarstern 128 GB",
-   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307902aa/?offer=22075300",
+   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307902aa/?offer=21684425",
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307902|Sehr gut|Polarstern|": {
@@ -3305,13 +3329,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      638.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     628.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 579.99,
    "missed": 0,
-   "price": 638.99,
+   "price": 628.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -3689,26 +3717,30 @@
     [
      "2026-12-21T12:59:44+00:00",
      659.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     637.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 544.99,
    "missed": 0,
-   "price": 659.99,
+   "price": 637.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
    "title": "iPad Air (2025) | M3 | 11\" - violett 128 GB",
-   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307903/?offer=21684406",
+   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307903/?offer=18679093",
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307903|Gut|violett|": {
-   "active": true,
+   "active": false,
    "color": "violett",
    "condition": "Gut",
    "first_seen": "2026-10-08T12:02:54+00:00",
-   "gone_since": "2026-10-09T19:33:01+00:00",
+   "gone_since": "2026-12-21T22:04:55+00:00",
    "history": [
     [
      "2026-10-08T12:02:54+00:00",
@@ -4118,7 +4150,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 549.0,
-   "missed": 1,
+   "missed": 2,
    "price": 599.0,
    "price_is_from": false,
    "seller": "",
@@ -4449,13 +4481,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      668.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     673.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 609.99,
    "missed": 0,
-   "price": 668.99,
+   "price": 673.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -4908,18 +4944,22 @@
     [
      "2026-12-21T12:59:44+00:00",
      648.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     632.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 569.99,
    "missed": 0,
-   "price": 648.99,
+   "price": 632.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
    "title": "iPad Air (2025) | M3 | 11\" - violett 128 GB",
-   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307903b/?offer=22065436",
+   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307903b/?offer=18679094",
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307904|Gut|violett|": {
@@ -5860,13 +5900,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      698.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     722.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 621.99,
    "missed": 0,
-   "price": 698.99,
+   "price": 722.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -6008,13 +6052,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      689.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     681.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 619.99,
    "missed": 0,
-   "price": 689.99,
+   "price": 681.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -6023,7 +6071,7 @@
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307906|Exzellent|spacegrau|": {
-   "active": false,
+   "active": true,
    "color": "spacegrau",
    "condition": "Exzellent",
    "first_seen": "2026-10-07T19:59:27+00:00",
@@ -6308,13 +6356,17 @@
     [
      "2026-12-19T23:10:10+00:00",
      810.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     783.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-19T23:10:10+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 653.99,
-   "missed": 2,
-   "price": 810.99,
+   "missed": 0,
+   "price": 783.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -6424,13 +6476,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      781.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     808.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 659.0,
    "missed": 0,
-   "price": 781.99,
+   "price": 808.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -6828,13 +6884,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      808.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     831.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 717.99,
    "missed": 0,
-   "price": 808.99,
+   "price": 831.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -7124,13 +7184,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      789.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     810.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 760.99,
    "missed": 0,
-   "price": 789.99,
+   "price": 810.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -7420,13 +7484,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      808.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     831.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 750.99,
    "missed": 0,
-   "price": 808.99,
+   "price": 831.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -7488,13 +7556,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      768.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     759.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 759.99,
    "missed": 0,
-   "price": 768.99,
+   "price": 759.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -7712,13 +7784,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      869.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     881.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 818.99,
    "missed": 0,
-   "price": 869.99,
+   "price": 881.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -7936,13 +8012,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      888.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     882.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 839.99,
    "missed": 0,
-   "price": 888.99,
+   "price": 882.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -8068,13 +8148,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      799.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     827.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 750.99,
    "missed": 0,
-   "price": 799.99,
+   "price": 827.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -8256,13 +8340,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      808.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     831.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 769.99,
    "missed": 0,
-   "price": 808.99,
+   "price": 831.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -8528,13 +8616,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      789.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     810.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 738.99,
    "missed": 0,
-   "price": 789.99,
+   "price": 810.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -8932,13 +9024,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      760.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     759.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 741.99,
    "missed": 0,
-   "price": 760.99,
+   "price": 759.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -9004,13 +9100,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      768.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     759.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 745.99,
    "missed": 0,
-   "price": 768.99,
+   "price": 759.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -9452,13 +9552,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      910.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     907.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 879.0,
    "missed": 0,
-   "price": 910.99,
+   "price": 907.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -9620,13 +9724,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      809.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     818.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 799.0,
    "missed": 0,
-   "price": 809.99,
+   "price": 818.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -9728,18 +9836,22 @@
     [
      "2026-12-21T12:59:44+00:00",
      948.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     939.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 903.99,
    "missed": 0,
-   "price": 948.99,
+   "price": 939.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
    "title": "iPad Air (2025) | M3 | 11\" - spacegrau 1000 GB",
-   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307912aa/?offer=21688675",
+   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307912aa/?offer=21688674",
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307913|Exzellent|blau|": {
@@ -9956,13 +10068,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      909.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     899.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 801.99,
    "missed": 0,
-   "price": 909.99,
+   "price": 899.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -10080,13 +10196,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      788.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     805.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 781.99,
    "missed": 0,
-   "price": 788.99,
+   "price": 805.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -10260,13 +10380,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      868.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     874.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 766.99,
    "missed": 0,
-   "price": 868.99,
+   "price": 874.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -10307,13 +10431,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      809.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     820.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 809.99,
    "missed": 0,
-   "price": 809.99,
+   "price": 820.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -10643,18 +10771,22 @@
     [
      "2026-12-21T12:59:44+00:00",
      957.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     950.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 887.99,
    "missed": 0,
-   "price": 957.99,
+   "price": 950.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
    "title": "iPad Air (2025) | M3 | 11\" - blau 1000 GB",
-   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307915/?offer=21688673",
+   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307915/?offer=21940491",
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307915|Gut|blau|": {
@@ -11043,18 +11175,22 @@
     [
      "2026-12-21T12:59:44+00:00",
      976.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     998.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 919.0,
    "missed": 0,
-   "price": 976.99,
+   "price": 998.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
    "title": "iPad Air (2025) | M3 | 11\" - blau 1000 GB",
-   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307915aa/?offer=21688671",
+   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307915aa/?offer=21940481",
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307916|Exzellent|violett|": {
@@ -11287,13 +11423,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      869.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     874.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 791.99,
    "missed": 0,
-   "price": 869.99,
+   "price": 874.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -11595,13 +11735,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      888.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     898.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 809.99,
    "missed": 0,
-   "price": 888.99,
+   "price": 898.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -11723,13 +11867,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      869.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     881.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 840.99,
    "missed": 0,
-   "price": 869.99,
+   "price": 881.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -12163,18 +12311,22 @@
     [
      "2026-12-21T12:59:44+00:00",
      909.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     887.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 810.99,
    "missed": 0,
-   "price": 909.99,
+   "price": 887.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
    "title": "iPad Air (2025) | M3 | 11\" - violett 1000 GB",
-   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307918/?offer=21688662",
+   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307918/?offer=21940281",
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307918|Premium|violett|": {
@@ -12351,18 +12503,22 @@
     [
      "2026-12-21T12:59:44+00:00",
      928.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     907.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 840.99,
    "missed": 0,
-   "price": 928.99,
+   "price": 907.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
    "title": "iPad Air (2025) | M3 | 11\" - violett 1000 GB",
-   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307918aa/?offer=21944439",
+   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307918aa/?offer=21940148",
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307919|Premium|violett|": {
@@ -13086,7 +13242,7 @@
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307922|Gut|Polarstern|": {
-   "active": false,
+   "active": true,
    "color": "Polarstern",
    "condition": "Gut",
    "first_seen": "2026-10-08T12:02:54+00:00",
@@ -13343,18 +13499,22 @@
     [
      "2026-12-14T08:59:03+00:00",
      736.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     725.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-14T08:59:03+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 645.99,
-   "missed": 2,
-   "price": 736.99,
+   "missed": 0,
+   "price": 725.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
    "title": "iPad Air (2025) | M3 | 11\" - Polarstern 256 GB",
-   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307922c/?offer=22013298",
+   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307922c/?offer=21684709",
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307922|Premium|Polarstern|": {
@@ -13747,18 +13907,22 @@
     [
      "2026-12-21T12:59:44+00:00",
      748.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     724.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 648.99,
    "missed": 0,
-   "price": 748.99,
+   "price": 724.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
    "title": "iPad Air (2025) | M3 | 11\" - Polarstern 256 GB",
-   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307922b/?offer=22074220",
+   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307922b/?offer=18715639",
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307923|Exzellent|Polarstern|": {
@@ -13979,18 +14143,22 @@
     [
      "2026-12-21T12:59:44+00:00",
      909.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     887.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
-   "min_price": 899.99,
+   "last_seen": "2026-12-21T22:04:55+00:00",
+   "min_price": 887.99,
    "missed": 0,
-   "price": 909.99,
+   "price": 887.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
    "title": "iPad Air (2025) | M3 | 11\" - Polarstern 1000 GB",
-   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307923/?offer=21688666",
+   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307923/?offer=21940275",
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307923|Premium|Polarstern|": {
@@ -14223,18 +14391,22 @@
     [
      "2026-12-21T12:59:44+00:00",
      916.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     908.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 870.99,
    "missed": 0,
-   "price": 916.99,
+   "price": 908.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
    "title": "iPad Air (2025) | M3 | 11\" - Polarstern 1000 GB",
-   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307923aa/?offer=21688665",
+   "url": "https://www.refurbed.de/p/ipad-air-7-2025-11/307923aa/?offer=21940146",
    "watch": "ipad-air-11-m3"
   },
   "ipad-air-11-m3::refurbed|307924|Exzellent|spacegrau|": {
@@ -14340,7 +14512,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 730.99,
-   "missed": 0,
+   "missed": 1,
    "price": 789.99,
    "price_is_from": false,
    "seller": "",
@@ -14971,13 +15143,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      758.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     765.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 648.99,
    "missed": 0,
-   "price": 758.99,
+   "price": 765.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -15263,13 +15439,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      878.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     875.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 854.99,
    "missed": 0,
-   "price": 878.99,
+   "price": 875.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -15899,13 +16079,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      708.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     724.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 629.0,
    "missed": 0,
-   "price": 708.99,
+   "price": 724.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -16315,13 +16499,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      648.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     638.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 609.0,
    "missed": 0,
-   "price": 648.99,
+   "price": 638.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -18254,7 +18442,7 @@
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 1095.0,
    "missed": 0,
    "price": 1155.99,
@@ -18266,11 +18454,11 @@
    "watch": "macbook-air-m4-13"
   },
   "macbook-air-m4-13::refurbed|307977|Gut|Mitternacht|": {
-   "active": true,
+   "active": false,
    "color": "Mitternacht",
    "condition": "Gut",
    "first_seen": "2026-11-17T14:26:02+00:00",
-   "gone_since": "2026-12-18T18:55:49+00:00",
+   "gone_since": "2026-12-21T22:04:55+00:00",
    "history": [
     [
      "2026-11-17T14:26:02+00:00",
@@ -18376,7 +18564,7 @@
    "last_alert_price": 1072.99,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 1056.0,
-   "missed": 1,
+   "missed": 2,
    "price": 1072.99,
    "price_is_from": false,
    "seller": "",
@@ -18491,13 +18679,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      1146.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     1080.92
     ]
    ],
-   "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
-   "min_price": 1083.99,
-   "missed": 1,
-   "price": 1146.99,
+   "last_alert_price": 1080.92,
+   "last_seen": "2026-12-21T22:04:55+00:00",
+   "min_price": 1080.92,
+   "missed": 0,
+   "price": 1080.92,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -18603,13 +18795,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      1114.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     1190.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 1114.99,
    "missed": 0,
-   "price": 1114.99,
+   "price": 1190.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -18635,26 +18831,30 @@
     [
      "2026-12-13T19:57:01+00:00",
      1459.0
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     1421.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 1349.0,
    "missed": 0,
-   "price": 1459.0,
+   "price": 1421.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
    "title": "Apple MacBook Air 2025 | 13.6\" | M4 - Mitternacht 512 GB",
-   "url": "https://www.refurbed.de/p/apple-macbook-air-m4-2025/308038/?offer=16623367",
+   "url": "https://www.refurbed.de/p/apple-macbook-air-m4-2025/308038/?offer=22080140",
    "watch": "macbook-air-m4-13"
   },
   "macbook-air-m4-13::refurbed|308038|Gut|Mitternacht|": {
-   "active": true,
+   "active": false,
    "color": "Mitternacht",
    "condition": "Gut",
    "first_seen": "2026-11-17T14:26:02+00:00",
-   "gone_since": "2026-12-18T18:55:49+00:00",
+   "gone_since": "2026-12-21T22:04:55+00:00",
    "history": [
     [
      "2026-11-17T14:26:02+00:00",
@@ -18680,7 +18880,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 1289.0,
-   "missed": 1,
+   "missed": 2,
    "price": 1451.99,
    "price_is_from": false,
    "seller": "",
@@ -18701,7 +18901,7 @@
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 1459.0,
    "missed": 0,
    "price": 1459.0,
@@ -18785,9 +18985,9 @@
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 1329.0,
-   "missed": 1,
+   "missed": 0,
    "price": 1376.99,
    "price_is_from": false,
    "seller": "",
@@ -19292,7 +19492,7 @@
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 1448.01,
    "missed": 0,
    "price": 1655.99,
@@ -19448,9 +19648,9 @@
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 1479.0,
-   "missed": 1,
+   "missed": 0,
    "price": 1643.99,
    "price_is_from": false,
    "seller": "",
@@ -19520,11 +19720,11 @@
    "watch": "macbook-air-m4-13"
   },
   "macbook-air-m4-13::refurbed|308220|Gut|Mitternacht|": {
-   "active": true,
+   "active": false,
    "color": "Mitternacht",
    "condition": "Gut",
    "first_seen": "2026-12-09T18:58:29+00:00",
-   "gone_since": "2026-12-18T18:55:49+00:00",
+   "gone_since": "2026-12-21T22:04:55+00:00",
    "history": [
     [
      "2026-12-09T18:58:29+00:00",
@@ -19550,7 +19750,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 1639.0,
-   "missed": 1,
+   "missed": 2,
    "price": 1680.99,
    "price_is_from": false,
    "seller": "",
@@ -19568,13 +19768,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      1878.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     1867.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
-   "min_price": 1878.99,
+   "last_seen": "2026-12-21T22:04:55+00:00",
+   "min_price": 1867.99,
    "missed": 0,
-   "price": 1878.99,
+   "price": 1867.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -19883,9 +20087,9 @@
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 1251.39,
-   "missed": 1,
+   "missed": 0,
    "price": 1323.76,
    "price_is_from": false,
    "seller": "",
@@ -19927,11 +20131,11 @@
    "watch": "macbook-air-m4-15"
   },
   "macbook-air-m4-15::refurbed|308516|Sehr gut|Mitternacht|": {
-   "active": true,
+   "active": false,
    "color": "Mitternacht",
    "condition": "Sehr gut",
    "first_seen": "2026-12-02T05:47:59+00:00",
-   "gone_since": "2026-12-08T20:28:52+00:00",
+   "gone_since": "2026-12-21T22:04:55+00:00",
    "history": [
     [
      "2026-12-02T05:47:59+00:00",
@@ -19957,7 +20161,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 1320.49,
-   "missed": 1,
+   "missed": 2,
    "price": 1344.45,
    "price_is_from": false,
    "seller": "",
@@ -20003,7 +20207,7 @@
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 1156.0,
    "missed": 0,
    "price": 1478.99,
@@ -20128,13 +20332,17 @@
     [
      "2026-12-21T12:59:44+00:00",
      1446.99
+    ],
+    [
+     "2026-12-21T22:04:55+00:00",
+     1516.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 1443.0,
    "missed": 0,
-   "price": 1446.99,
+   "price": 1516.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -20190,9 +20398,9 @@
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 1843.19,
-   "missed": 1,
+   "missed": 0,
    "price": 1843.19,
    "price_is_from": false,
    "seller": "",
@@ -20388,7 +20596,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 1825.99,
-   "missed": 0,
+   "missed": 1,
    "price": 1860.99,
    "price_is_from": false,
    "seller": "",
@@ -20530,9 +20738,9 @@
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 1509.86,
-   "missed": 1,
+   "missed": 0,
    "price": 1518.99,
    "price_is_from": false,
    "seller": "",
@@ -20809,7 +21017,7 @@
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-21T12:59:44+00:00",
+   "last_seen": "2026-12-21T22:04:55+00:00",
    "min_price": 2575.99,
    "missed": 0,
    "price": 2621.99,
@@ -20870,17 +21078,6 @@
   }
  },
  "runs": [
-  {
-   "shops": {
-    "refurbed": {
-     "complete": true,
-     "errors": [],
-     "offers": 1015,
-     "pages": 76
-    }
-   },
-   "ts": "2026-11-01T23:36:44+00:00"
-  },
   {
    "shops": {
     "refurbed": {
@@ -21992,11 +22189,22 @@
     }
    },
    "ts": "2026-12-21T12:59:44+00:00"
+  },
+  {
+   "shops": {
+    "refurbed": {
+     "complete": true,
+     "errors": [],
+     "offers": 1039,
+     "pages": 75
+    }
+   },
+   "ts": "2026-12-21T22:04:55+00:00"
   }
  ],
  "summary_best": {
   "ipad-air-11-m3": 599.0,
-  "macbook-air-m4-13": 1072.99,
+  "macbook-air-m4-13": 1080.92,
   "macbook-air-m4-15": 1323.76
  }
 }
