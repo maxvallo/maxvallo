@@ -438,13 +438,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      690.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     699.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 610.99,
    "missed": 0,
-   "price": 690.99,
+   "price": 699.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -930,13 +934,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      727.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     708.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 645.99,
    "missed": 0,
-   "price": 727.99,
+   "price": 708.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -1754,13 +1762,17 @@
     [
      "2026-12-20T20:34:46+00:00",
      610.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     602.44
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 529.0,
    "missed": 0,
-   "price": 610.99,
+   "price": 602.44,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -1825,13 +1837,17 @@
     [
      "2026-12-20T20:34:46+00:00",
      634.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     635.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 633.99,
    "missed": 0,
-   "price": 634.99,
+   "price": 635.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -2209,13 +2225,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      651.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     659.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 520.36,
    "missed": 0,
-   "price": 651.99,
+   "price": 659.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -2877,13 +2897,17 @@
     [
      "2026-12-20T20:34:46+00:00",
      680.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     668.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 614.99,
    "missed": 0,
-   "price": 680.99,
+   "price": 668.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -3277,13 +3301,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      633.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     638.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 579.99,
    "missed": 0,
-   "price": 633.99,
+   "price": 638.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -3657,13 +3685,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      651.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     659.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 544.99,
    "missed": 0,
-   "price": 651.99,
+   "price": 659.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -4086,7 +4118,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 549.0,
-   "missed": 0,
+   "missed": 1,
    "price": 599.0,
    "price_is_from": false,
    "seller": "",
@@ -4413,13 +4445,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      687.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     668.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 609.99,
    "missed": 0,
-   "price": 687.99,
+   "price": 668.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -4868,13 +4904,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      641.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     648.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 569.99,
    "missed": 0,
-   "price": 641.99,
+   "price": 648.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -5816,13 +5856,17 @@
     [
      "2026-12-20T20:34:46+00:00",
      689.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     698.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 621.99,
    "missed": 0,
-   "price": 689.99,
+   "price": 698.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -5960,13 +6004,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      685.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     689.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 619.99,
    "missed": 0,
-   "price": 685.99,
+   "price": 689.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -6372,13 +6420,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      808.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     781.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 659.0,
    "missed": 0,
-   "price": 808.99,
+   "price": 781.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -6772,13 +6824,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      831.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     808.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 717.99,
    "missed": 0,
-   "price": 831.99,
+   "price": 808.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -7064,13 +7120,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      810.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     789.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 760.99,
    "missed": 0,
-   "price": 810.99,
+   "price": 789.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -7356,13 +7416,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      810.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     808.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 750.99,
    "missed": 0,
-   "price": 810.99,
+   "price": 808.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -7420,13 +7484,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      759.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     768.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 759.99,
    "missed": 0,
-   "price": 759.99,
+   "price": 768.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -7640,13 +7708,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      883.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     869.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 818.99,
    "missed": 0,
-   "price": 883.99,
+   "price": 869.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -7860,13 +7932,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      883.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     888.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 839.99,
    "missed": 0,
-   "price": 883.99,
+   "price": 888.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -7988,13 +8064,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      827.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     799.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 750.99,
    "missed": 0,
-   "price": 827.99,
+   "price": 799.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -8172,13 +8252,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      810.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     808.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 769.99,
    "missed": 0,
-   "price": 810.99,
+   "price": 808.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -8440,13 +8524,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      810.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     789.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 738.99,
    "missed": 0,
-   "price": 810.99,
+   "price": 789.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -8840,13 +8928,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      759.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     760.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 741.99,
    "missed": 0,
-   "price": 759.99,
+   "price": 760.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -8908,13 +9000,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      759.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     768.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 745.99,
    "missed": 0,
-   "price": 759.99,
+   "price": 768.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -9352,13 +9448,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      907.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     910.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 879.0,
    "missed": 0,
-   "price": 907.99,
+   "price": 910.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -9516,13 +9616,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      820.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     809.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 799.0,
    "missed": 0,
-   "price": 820.99,
+   "price": 809.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -9620,13 +9724,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      940.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     948.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 903.99,
    "missed": 0,
-   "price": 940.99,
+   "price": 948.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -9844,13 +9952,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      899.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     909.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 801.99,
    "missed": 0,
-   "price": 899.99,
+   "price": 909.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -9964,13 +10076,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      781.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     788.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 781.99,
    "missed": 0,
-   "price": 781.99,
+   "price": 788.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -10140,13 +10256,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      876.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     868.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 766.99,
    "missed": 0,
-   "price": 876.99,
+   "price": 868.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -10183,13 +10303,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      820.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     809.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 809.99,
    "missed": 0,
-   "price": 820.99,
+   "price": 809.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -10515,13 +10639,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      950.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     957.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 887.99,
    "missed": 0,
-   "price": 950.99,
+   "price": 957.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -10911,13 +11039,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      1002.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     976.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 919.0,
    "missed": 0,
-   "price": 1002.99,
+   "price": 976.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -11151,13 +11283,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      876.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     869.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 791.99,
    "missed": 0,
-   "price": 876.99,
+   "price": 869.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -11455,13 +11591,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      898.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     888.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 809.99,
    "missed": 0,
-   "price": 898.99,
+   "price": 888.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -11579,13 +11719,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      883.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     869.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 840.99,
    "missed": 0,
-   "price": 883.99,
+   "price": 869.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -12015,13 +12159,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      907.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     909.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 810.99,
    "missed": 0,
-   "price": 907.99,
+   "price": 909.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -12199,13 +12347,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      941.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     928.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 840.99,
    "missed": 0,
-   "price": 941.99,
+   "price": 928.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -13591,13 +13743,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      767.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     748.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 648.99,
    "missed": 0,
-   "price": 767.99,
+   "price": 748.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -13819,13 +13975,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      907.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     909.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 899.99,
    "missed": 0,
-   "price": 907.99,
+   "price": 909.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -14059,13 +14219,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      908.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     916.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 870.99,
    "missed": 0,
-   "price": 908.99,
+   "price": 916.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -14174,7 +14338,7 @@
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 730.99,
    "missed": 0,
    "price": 789.99,
@@ -14803,13 +14967,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      770.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     758.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 648.99,
    "missed": 0,
-   "price": 770.99,
+   "price": 758.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -15091,13 +15259,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      875.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     878.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 854.99,
    "missed": 0,
-   "price": 875.99,
+   "price": 878.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -15723,13 +15895,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      704.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     708.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 629.0,
    "missed": 0,
-   "price": 704.99,
+   "price": 708.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -16135,13 +16311,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      642.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     648.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 609.0,
    "missed": 0,
-   "price": 642.99,
+   "price": 648.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -18067,13 +18247,17 @@
     [
      "2026-12-20T16:10:00+00:00",
      1128.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     1155.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 1095.0,
    "missed": 0,
-   "price": 1128.99,
+   "price": 1155.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -18192,7 +18376,7 @@
    "last_alert_price": 1072.99,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 1056.0,
-   "missed": 0,
+   "missed": 1,
    "price": 1072.99,
    "price_is_from": false,
    "seller": "",
@@ -18312,7 +18496,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 1083.99,
-   "missed": 0,
+   "missed": 1,
    "price": 1146.99,
    "price_is_from": false,
    "seller": "",
@@ -18402,7 +18586,7 @@
    "watch": "macbook-air-m4-13"
   },
   "macbook-air-m4-13::refurbed|307984|Premium|Mitternacht|": {
-   "active": false,
+   "active": true,
    "color": "Mitternacht",
    "condition": "Premium",
    "first_seen": "2026-11-18T21:57:40+00:00",
@@ -18415,13 +18599,17 @@
     [
      "2026-12-18T18:55:49+00:00",
      1312.0
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     1114.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-18T23:42:51+00:00",
-   "min_price": 1250.0,
-   "missed": 2,
-   "price": 1312.0,
+   "last_seen": "2026-12-21T12:59:44+00:00",
+   "min_price": 1114.99,
+   "missed": 0,
+   "price": 1114.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -18450,7 +18638,7 @@
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 1349.0,
    "missed": 0,
    "price": 1459.0,
@@ -18492,7 +18680,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 1289.0,
-   "missed": 0,
+   "missed": 1,
    "price": 1451.99,
    "price_is_from": false,
    "seller": "",
@@ -18513,7 +18701,7 @@
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 1459.0,
    "missed": 0,
    "price": 1459.0,
@@ -18599,7 +18787,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 1329.0,
-   "missed": 0,
+   "missed": 1,
    "price": 1376.99,
    "price_is_from": false,
    "seller": "",
@@ -19097,13 +19285,17 @@
     [
      "2026-12-19T10:46:56+00:00",
      1657.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     1655.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 1448.01,
    "missed": 0,
-   "price": 1657.99,
+   "price": 1655.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -19258,7 +19450,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 1479.0,
-   "missed": 0,
+   "missed": 1,
    "price": 1643.99,
    "price_is_from": false,
    "seller": "",
@@ -19358,7 +19550,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 1639.0,
-   "missed": 0,
+   "missed": 1,
    "price": 1680.99,
    "price_is_from": false,
    "seller": "",
@@ -19379,7 +19571,7 @@
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 1878.99,
    "missed": 0,
    "price": 1878.99,
@@ -19693,7 +19885,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 1251.39,
-   "missed": 0,
+   "missed": 1,
    "price": 1323.76,
    "price_is_from": false,
    "seller": "",
@@ -19765,7 +19957,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 1320.49,
-   "missed": 0,
+   "missed": 1,
    "price": 1344.45,
    "price_is_from": false,
    "seller": "",
@@ -19804,13 +19996,17 @@
     [
      "2026-12-18T23:42:51+00:00",
      1384.0
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     1478.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 1156.0,
    "missed": 0,
-   "price": 1384.0,
+   "price": 1478.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -19928,13 +20124,17 @@
     [
      "2026-12-20T10:51:04+00:00",
      1444.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     1446.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 1443.0,
    "missed": 0,
-   "price": 1444.99,
+   "price": 1446.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -19992,7 +20192,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 1843.19,
-   "missed": 0,
+   "missed": 1,
    "price": 1843.19,
    "price_is_from": false,
    "seller": "",
@@ -20179,13 +20379,17 @@
     [
      "2026-12-20T10:51:04+00:00",
      1825.99
+    ],
+    [
+     "2026-12-21T12:59:44+00:00",
+     1860.99
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 1825.99,
    "missed": 0,
-   "price": 1825.99,
+   "price": 1860.99,
    "price_is_from": false,
    "seller": "",
    "shop": "refurbed",
@@ -20328,7 +20532,7 @@
    "last_alert_price": null,
    "last_seen": "2026-12-20T20:34:46+00:00",
    "min_price": 1509.86,
-   "missed": 0,
+   "missed": 1,
    "price": 1518.99,
    "price_is_from": false,
    "seller": "",
@@ -20605,7 +20809,7 @@
     ]
    ],
    "last_alert_price": null,
-   "last_seen": "2026-12-20T20:34:46+00:00",
+   "last_seen": "2026-12-21T12:59:44+00:00",
    "min_price": 2575.99,
    "missed": 0,
    "price": 2621.99,
@@ -20666,17 +20870,6 @@
   }
  },
  "runs": [
-  {
-   "shops": {
-    "refurbed": {
-     "complete": true,
-     "errors": [],
-     "offers": 989,
-     "pages": 74
-    }
-   },
-   "ts": "2026-11-01T18:57:07+00:00"
-  },
   {
    "shops": {
     "refurbed": {
@@ -21788,6 +21981,17 @@
     }
    },
    "ts": "2026-12-20T20:34:46+00:00"
+  },
+  {
+   "shops": {
+    "refurbed": {
+     "complete": true,
+     "errors": [],
+     "offers": 1027,
+     "pages": 76
+    }
+   },
+   "ts": "2026-12-21T12:59:44+00:00"
   }
  ],
  "summary_best": {
