@@ -22123,17 +22123,6 @@
     "refurbed": {
      "complete": true,
      "errors": [],
-     "offers": 479,
-     "pages": 48
-    }
-   },
-   "ts": "2026-11-08T11:56:40+00:00"
-  },
-  {
-   "shops": {
-    "refurbed": {
-     "complete": true,
-     "errors": [],
      "offers": 439,
      "pages": 52
     }
@@ -23240,6 +23229,21 @@
     }
    },
    "ts": "2026-12-26T18:52:39+00:00"
+  },
+  {
+   "shops": {
+    "refurbed": {
+     "complete": false,
+     "errors": [
+      "https://www.refurbed.de/p/apple-macbook-air-m4-2025/: HTTP 502",
+      "https://www.refurbed.de/p/apple-macbook-air-m4-2025-15/: HTTP 502",
+      "https://www.refurbed.de/p/ipad-air-7-2025-11/: HTTP 502"
+     ],
+     "offers": 0,
+     "pages": 0
+    }
+   },
+   "ts": "2026-12-26T23:41:01+00:00"
   }
  ],
  "summary_best": {

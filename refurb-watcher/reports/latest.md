@@ -1,8 +1,8 @@
-# Refurb-Watcher – Stand 26.12.2026 19:57
+# Refurb-Watcher – Stand 27.12.2026 00:42
 
 | Shop | Seiten | Angebote gelesen | Status |
 |---|---|---|---|
-| refurbed | 90 | 1220 | ✅ |
+| refurbed | 0 | 0 | ⚠️ https://www.refurbed.de/p/apple-macbook-air-m4-2025/: HTTP 502; https://www.refurbed.de/p/apple-macbook-air-m4-2025-15/: HTTP 502; https://www.refurbed.de/p/ipad-air-7-2025-11/: HTTP 502 |
 
 ## MacBook Air 13" M4 (2025) Mitternacht
 
@@ -66,14 +66,3 @@ Aktive Angebote: **51** · günstigstes jetzt: **593,74 €** · Tiefstpreis sei
 **Neu in den letzten 7 Tagen:**
 
 - 20.12. 11:51 – 641,99 € – refurbed – [iPad Air (2025) | M3 | 11" - spacegrau 128 GB · Zustand: Sehr gut](https://www.refurbed.de/p/ipad-air-7-2025-11/307901b/?offer=21899390)
-
-## Änderungen im letzten Lauf
-
-- 📉 günstiger: 1.491,99 € (vorher 1.581,99 €) – refurbed – [Apple MacBook Air 2025 | 15.3" | M4 - Mitternacht 512 GB · Zustand: Exzellent](https://www.refurbed.de/p/apple-macbook-air-m4-2025-15/308536/?offer=21838971)
-- 📈 teurer: 1.074,99 € (vorher 1.068,99 €) – refurbed – [Apple MacBook Air 2025 | 13.6" | M4 - Mitternacht 256 GB · Zustand: Gut](https://www.refurbed.de/p/apple-macbook-air-m4-2025/307977c/?offer=19844989)
-- 📈 teurer: 1.278,99 € (vorher 1.246,99 €) – refurbed – [Apple MacBook Air 2025 | 13.6" | M4 - Mitternacht 512 GB · Zustand: Gut](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308038c/?offer=21479309)
-- 📉 günstiger: 1.298,99 € (vorher 1.321,99 €) – refurbed – [Apple MacBook Air 2025 | 13.6" | M4 - Mitternacht 512 GB · Zustand: Exzellent](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308038/?offer=16623367)
-- 📉 günstiger: 622,99 € (vorher 636,99 €) – refurbed – [iPad Air (2025) | M3 | 11" - Polarstern 128 GB · Zustand: Sehr gut](https://www.refurbed.de/p/ipad-air-7-2025-11/307902b/?offer=18679077)
-- 📉 günstiger: 761,99 € (vorher 768,99 €) – refurbed – [iPad Air (2025) | M3 | 11" - Polarstern 256 GB · Zustand: Exzellent](https://www.refurbed.de/p/ipad-air-7-2025-11/307922/?offer=21684452)
-- 📈 teurer: 593,74 € (vorher 579,00 €) – refurbed – [iPad Air (2025) | M3 | 11" - violett 128 GB · Zustand: Gut](https://www.refurbed.de/p/ipad-air-7-2025-11/307903c/?offer=21684508)
-- 📈 teurer: 622,99 € (vorher 579,99 €) – refurbed – [iPad Air (2025) | M3 | 11" - blau 128 GB · Zustand: Gut](https://www.refurbed.de/p/ipad-air-7-2025-11/307929c/?offer=21377193)
