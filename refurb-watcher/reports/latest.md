@@ -1,8 +1,8 @@
-# Refurb-Watcher – Stand 25.12.2026 20:55
+# Refurb-Watcher – Stand 26.12.2026 01:05
 
 | Shop | Seiten | Angebote gelesen | Status |
 |---|---|---|---|
-| refurbed | 79 | 1121 | ✅ |
+| refurbed | 89 | 1227 | ✅ |
 
 ## MacBook Air 13" M4 (2025) Mitternacht
 
@@ -16,7 +16,7 @@ Aktive Angebote: **12** · günstigstes jetzt: **1.068,99 €** · Tiefstpreis s
 | 1.159,99 € | refurbed | [Apple MacBook Air 2025 \| 13.6" \| M4 - Mitternacht 256 GB · Zustand: Premium](https://www.refurbed.de/p/apple-macbook-air-m4-2025/307984aa/?offer=21786427) | 18.11. |
 | 1.246,99 € | refurbed | [Apple MacBook Air 2025 \| 13.6" \| M4 - Mitternacht 512 GB · Zustand: Gut](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308038c/?offer=21479309) | 17.11. |
 | 1.295,99 € | refurbed | [Apple MacBook Air 2025 \| 13.6" \| M4 - Mitternacht 512 GB · Zustand: Sehr gut](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308038b/?offer=21479120) | 17.11. |
-| 1.356,99 € | refurbed | [Apple MacBook Air 2025 \| 13.6" \| M4 - Mitternacht 512 GB · Zustand: Exzellent](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308038/?offer=16623367) | 18.11. |
+| 1.409,99 € | refurbed | [Apple MacBook Air 2025 \| 13.6" \| M4 - Mitternacht 512 GB · Zustand: Exzellent](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308038/?offer=16623367) | 18.11. |
 | 1.459,00 € | refurbed | [Apple MacBook Air 2025 \| 13.6" \| M4 - Mitternacht 512 GB · Zustand: Premium](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308038aa/?offer=18737699) | 08.12. |
 | 1.618,99 € | refurbed | [Apple MacBook Air 2025 \| 13.6" \| M4 - Mitternacht 1000 GB · Zustand: Exzellent](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308058/?offer=21635889) | 10.11. |
 | 1.619,99 € | refurbed | [Apple MacBook Air 2025 \| 13.6" \| M4 - Mitternacht 1000 GB · Zustand: Sehr gut](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308058b/?offer=21636061) | 10.11. |
@@ -35,7 +35,7 @@ Aktive Angebote: **6** · günstigstes jetzt: **1.204,00 €** · Tiefstpreis se
 | Preis | Shop | Angebot | seit |
 |---:|---|---|---|
 | 1.204,00 € | refurbed | [Apple MacBook Air 2025 \| 15.3" \| M4 - Mitternacht 256 GB · Zustand: Gut](https://www.refurbed.de/p/apple-macbook-air-m4-2025-15/308516c/?offer=22095444) | 15.12. |
-| 1.382,99 € | refurbed | [Apple MacBook Air 2025 \| 15.3" \| M4 - Mitternacht 256 GB · Zustand: Exzellent](https://www.refurbed.de/p/apple-macbook-air-m4-2025-15/308516/?offer=13176768) | 25.11. |
+| 1.375,46 € | refurbed | [Apple MacBook Air 2025 \| 15.3" \| M4 - Mitternacht 256 GB · Zustand: Exzellent](https://www.refurbed.de/p/apple-macbook-air-m4-2025-15/308516/?offer=13176768) | 25.11. |
 | 1.491,99 € | refurbed | [Apple MacBook Air 2025 \| 15.3" \| M4 - Mitternacht 512 GB · Zustand: Exzellent](https://www.refurbed.de/p/apple-macbook-air-m4-2025-15/308536/?offer=21838971) | 23.11. |
 | 1.518,99 € | refurbed | [Apple MacBook Air 2025 \| 15.3" \| M4 - Mitternacht 512 GB · Zustand: Gut](https://www.refurbed.de/p/apple-macbook-air-m4-2025-15/308779c/?offer=13177190) | 03.12. |
 | 1.843,19 € | refurbed | [Apple MacBook Air 2025 \| 15.3" \| M4 - Mitternacht 512 GB · Zustand: Sehr gut](https://www.refurbed.de/p/apple-macbook-air-m4-2025-15/308536b/?offer=22056755) | 17.12. |
@@ -69,8 +69,5 @@ Aktive Angebote: **51** · günstigstes jetzt: **579,00 €** · Tiefstpreis sei
 
 ## Änderungen im letzten Lauf
 
-- 📉 günstiger: 1.071,99 € (vorher 1.072,99 €) – refurbed – [Apple MacBook Air 2025 | 13.6" | M4 - Mitternacht 256 GB · Zustand: Sehr gut](https://www.refurbed.de/p/apple-macbook-air-m4-2025/307977b/?offer=18752792)
-- 📉 günstiger: 1.295,99 € (vorher 1.371,99 €) – refurbed – [Apple MacBook Air 2025 | 13.6" | M4 - Mitternacht 512 GB · Zustand: Sehr gut](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308038b/?offer=21479120)
-- 📈 teurer: 1.619,99 € (vorher 1.614,99 €) – refurbed – [Apple MacBook Air 2025 | 13.6" | M4 - Mitternacht 1000 GB · Zustand: Sehr gut](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308058b/?offer=21636061)
-- 📈 teurer: 729,99 € (vorher 708,99 €) – refurbed – [iPad Air (2025) | M3 | 11" - violett 256 GB · Zustand: Gut](https://www.refurbed.de/p/ipad-air-7-2025-11/307928c/?offer=18736096)
-- 📉 günstiger: 1.356,99 € (vorher 1.422,99 €) – refurbed – [Apple MacBook Air 2025 | 13.6" | M4 - Mitternacht 512 GB · Zustand: Exzellent](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308038/?offer=16623367)
+- 📈 teurer: 1.409,99 € (vorher 1.356,99 €) – refurbed – [Apple MacBook Air 2025 | 13.6" | M4 - Mitternacht 512 GB · Zustand: Exzellent](https://www.refurbed.de/p/apple-macbook-air-m4-2025/308038/?offer=16623367)
+- 📉 günstiger: 1.375,46 € (vorher 1.382,99 €) – refurbed – [Apple MacBook Air 2025 | 15.3" | M4 - Mitternacht 256 GB · Zustand: Exzellent](https://www.refurbed.de/p/apple-macbook-air-m4-2025-15/308516/?offer=13176768)
